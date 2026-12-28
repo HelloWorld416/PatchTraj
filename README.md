@@ -32,8 +32,8 @@ datasets/
 ├── __init__.py
 ├── data_process.py
 ├── sdd/
-│   ├── train_8_12.npy
-│   └── val_8_12.npy
+│   ├── sdd_train.npy
+│   └── sdd_val.npy
 ├── nba/
 │   ├── nba_train.npy
 │   └── nba_test.npy
