@@ -275,9 +275,9 @@ class SDDDataset(Dataset):
         s = 0
 
         if self.mode == 'train':
-            data_path = data_path + '/' + 'sdd/train_8_12.npy'
+            data_path = data_path + '/' + 'sdd/sdd_train.npy'
         elif self.mode == 'test':
-            data_path = data_path + '/' + 'sdd/val_8_12.npy'
+            data_path = data_path + '/' + 'sdd/sdd_test.npy'
         data = np.load(data_path)
 
         assert data.shape[1] == obs_len + pred_len
