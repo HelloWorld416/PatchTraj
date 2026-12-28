@@ -129,6 +129,3 @@ done
 
 This project is released under the [MIT License](LICENSE).
 
-## Acknowledgement
-
-The README organization follows [CondTraj](https://github.com/HelloWorld416/CondTraj). We thank the dataset authors and the PyTorch ecosystem contributors for their work.
