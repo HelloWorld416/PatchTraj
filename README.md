@@ -33,7 +33,7 @@ datasets/
 ├── data_process.py
 ├── sdd/
 │   ├── sdd_train.npy
-│   └── sdd_val.npy
+│   └── sdd_test.npy
 ├── nba/
 │   ├── nba_train.npy
 │   └── nba_test.npy
